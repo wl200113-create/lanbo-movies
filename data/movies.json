@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:20:29.420Z",
+  "updatedAt": "2026-12-30T12:38:09.588Z",
   "source": "douban-mirror",
   "minRating": 7.3,
   "curator": {
@@ -31,7 +31,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.7,
-      "ratingCount": 3376850,
+      "ratingCount": 3376938,
       "directors": [
         "弗兰克·德拉邦特"
       ],
@@ -70,7 +70,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 9.6,
-      "ratingCount": 2474839,
+      "ratingCount": 2474895,
       "directors": [
         "陈凯歌"
       ],
@@ -110,7 +110,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.6,
-      "ratingCount": 775065,
+      "ratingCount": 775116,
       "directors": [
         "比利·怀尔德"
       ],
@@ -149,7 +149,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.5,
-      "ratingCount": 2552292,
+      "ratingCount": 2552365,
       "directors": [
         "詹姆斯·卡梅隆"
       ],
@@ -187,7 +187,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.5,
-      "ratingCount": 2476720,
+      "ratingCount": 2476768,
       "directors": [
         "罗伯特·泽米吉斯"
       ],
@@ -227,7 +227,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.5,
-      "ratingCount": 1510422,
+      "ratingCount": 1510449,
       "directors": [
         "罗伯托·贝尼尼"
       ],
@@ -266,7 +266,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.5,
-      "ratingCount": 1269872,
+      "ratingCount": 1269901,
       "directors": [
         "史蒂文·斯皮尔伯格"
       ],
@@ -305,7 +305,7 @@
       "regionGroup": "日韩",
       "language": "",
       "rating": 9.4,
-      "ratingCount": 2590964,
+      "ratingCount": 2591037,
       "directors": [
         "宫崎骏"
       ],
@@ -344,7 +344,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.4,
-      "ratingCount": 2251446,
+      "ratingCount": 2251522,
       "directors": [
         "克里斯托弗·诺兰"
       ],
@@ -383,7 +383,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.4,
-      "ratingCount": 2594295,
+      "ratingCount": 2594338,
       "directors": [
         "吕克·贝松"
       ],
@@ -423,7 +423,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.4,
-      "ratingCount": 2376706,
+      "ratingCount": 2376762,
       "directors": [
         "克里斯托弗·诺兰"
       ],
@@ -461,7 +461,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.4,
-      "ratingCount": 2072777,
+      "ratingCount": 2072849,
       "directors": [
         "彼得·威尔"
       ],
@@ -498,7 +498,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.4,
-      "ratingCount": 1569423,
+      "ratingCount": 1569462,
       "directors": [
         "拉斯·霍尔斯道姆"
       ],
@@ -535,7 +535,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.4,
-      "ratingCount": 596521,
+      "ratingCount": 596544,
       "directors": [
         "西德尼·吕美特"
       ],
@@ -573,7 +573,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 1920776,
+      "ratingCount": 1920842,
       "directors": [
         "朱塞佩·托纳多雷"
       ],
@@ -613,7 +613,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 2379931,
+      "ratingCount": 2380016,
       "directors": [
         "拜伦·霍华德",
         "瑞奇·摩尔"
@@ -653,7 +653,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 1537539,
+      "ratingCount": 1537571,
       "directors": [
         "安德鲁·斯坦顿"
       ],
@@ -691,7 +691,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 1502895,
+      "ratingCount": 1502939,
       "directors": [
         "克里斯托夫·巴哈蒂"
       ],
@@ -730,7 +730,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 1601483,
+      "ratingCount": 1601526,
       "directors": [
         "刘伟强",
         "麦兆辉"
@@ -768,7 +768,7 @@
       "regionGroup": "日韩",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 1053901,
+      "ratingCount": 1053922,
       "directors": [
         "黄东赫"
       ],
@@ -806,7 +806,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 1327079,
+      "ratingCount": 1327128,
       "directors": [
         "奥利维埃·纳卡什",
         "埃里克·托莱达诺"
@@ -845,7 +845,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 1134773,
+      "ratingCount": 1134809,
       "directors": [
         "弗朗西斯·福特·科波拉"
       ],
@@ -884,7 +884,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 1054107,
+      "ratingCount": 1054141,
       "directors": [
         "贝纳尔多·贝托鲁奇"
       ],
@@ -923,7 +923,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 993522,
+      "ratingCount": 993551,
       "directors": [
         "张艺谋"
       ],
@@ -963,7 +963,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 932502,
+      "ratingCount": 932536,
       "directors": [
         "彼得·杰克逊"
       ],
@@ -1003,7 +1003,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 818027,
+      "ratingCount": 818058,
       "directors": [
         "维克多·弗莱明",
         "乔治·库克"
@@ -1043,7 +1043,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 815220,
+      "ratingCount": 815259,
       "directors": [
         "阿兰·葛斯彭纳"
       ],
@@ -1080,7 +1080,7 @@
       "regionGroup": "日韩",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 792456,
+      "ratingCount": 792475,
       "directors": [
         "李濬益"
       ],
@@ -1118,7 +1118,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 733204,
+      "ratingCount": 733221,
       "directors": [
         "姜文"
       ],
@@ -1158,7 +1158,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 768510,
+      "ratingCount": 768532,
       "directors": [
         "罗曼·波兰斯基"
       ],
@@ -1195,7 +1195,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 9.3,
-      "ratingCount": 8144,
+      "ratingCount": 8161,
       "directors": [
         "桂皓璇",
         "侯雨萌"
@@ -1235,7 +1235,7 @@
       "regionGroup": "其他",
       "language": "",
       "rating": 9.2,
-      "ratingCount": 2118285,
+      "ratingCount": 2118338,
       "directors": [
         "拉吉库马尔·希拉尼"
       ],
@@ -1275,7 +1275,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 9.2,
-      "ratingCount": 1742070,
+      "ratingCount": 1742102,
       "directors": [
         "刘镇伟"
       ],
@@ -1313,7 +1313,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.2,
-      "ratingCount": 1464525,
+      "ratingCount": 1464666,
       "directors": [
         "克里斯·哥伦布"
       ],
@@ -1352,7 +1352,7 @@
       "regionGroup": "日韩",
       "language": "",
       "rating": 9.2,
-      "ratingCount": 1437667,
+      "ratingCount": 1437690,
       "directors": [
         "宫崎骏"
       ],
@@ -1393,7 +1393,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.2,
-      "ratingCount": 1223674,
+      "ratingCount": 1223700,
       "directors": [
         "克里斯托弗·诺兰"
       ],
@@ -1432,7 +1432,7 @@
       "regionGroup": "日韩",
       "language": "",
       "rating": 9.2,
-      "ratingCount": 1029726,
+      "ratingCount": 1029755,
       "directors": [
         "宫崎骏"
       ],
@@ -1469,7 +1469,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.2,
-      "ratingCount": 912073,
+      "ratingCount": 912103,
       "directors": [
         "彼得·威尔"
       ],
@@ -1509,7 +1509,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.2,
-      "ratingCount": 879205,
+      "ratingCount": 879238,
       "directors": [
         "彼得·杰克逊"
       ],
@@ -1549,7 +1549,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.1,
-      "ratingCount": 2049466,
+      "ratingCount": 2049549,
       "directors": [
         "李·昂克里奇",
         "阿德里安·莫利纳"
@@ -1589,7 +1589,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.1,
-      "ratingCount": 1718891,
+      "ratingCount": 1718920,
       "directors": [
         "加布里埃莱·穆奇诺"
       ],
@@ -1628,7 +1628,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.1,
-      "ratingCount": 2090574,
+      "ratingCount": 2090625,
       "directors": [
         "罗伯·莱纳"
       ],
@@ -1668,7 +1668,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.1,
-      "ratingCount": 1533684,
+      "ratingCount": 1533723,
       "directors": [
         "彼特·道格特",
         "鲍勃·彼德森"
@@ -1709,7 +1709,7 @@
       "regionGroup": "日韩",
       "language": "",
       "rating": 9.1,
-      "ratingCount": 1327668,
+      "ratingCount": 1327702,
       "directors": [
         "宫崎骏"
       ],
@@ -1748,7 +1748,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 9.1,
-      "ratingCount": 1244210,
+      "ratingCount": 1244249,
       "directors": [
         "史蒂文·斯皮尔伯格"
       ],
@@ -1787,7 +1787,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 9.1,
-      "ratingCount": 1515643,
+      "ratingCount": 1515673,
       "directors": [
         "李安"
       ],
@@ -1825,7 +1825,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 9,
-      "ratingCount": 2398483,
+      "ratingCount": 2398536,
       "directors": [
         "文牧野"
       ],
@@ -1865,7 +1865,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 9,
-      "ratingCount": 1956940,
+      "ratingCount": 1956999,
       "directors": [
         "姜文"
       ],
@@ -1905,7 +1905,7 @@
       "regionGroup": "其他",
       "language": "",
       "rating": 9,
-      "ratingCount": 1781212,
+      "ratingCount": 1781256,
       "directors": [
         "涅提·蒂瓦里"
       ],
@@ -1945,7 +1945,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 9,
-      "ratingCount": 1394550,
+      "ratingCount": 1394578,
       "directors": [
         "刘镇伟"
       ],
@@ -1984,7 +1984,7 @@
       "regionGroup": "日韩",
       "language": "",
       "rating": 9,
-      "ratingCount": 21152,
+      "ratingCount": 21697,
       "directors": [
         "李允正"
       ],
@@ -1997,6 +1997,43 @@
       "status": "",
       "poster": "assets/posters/36924132.jpg",
       "summary": "1970年代光鲜亮丽的韩国演艺圈，出身平凡的一群好友要把握机会，将坚毅决心化为舞台荣耀，闯出自己的一片天。",
+      "highlights": "",
+      "audience": "",
+      "tag": "🏆 神作",
+      "listTag": "hot",
+      "curatorNote": "",
+      "series": "",
+      "wantCount": 0,
+      "oneLine": "",
+      "platforms": []
+    },
+    {
+      "id": "db38397649",
+      "doubanId": "38397649",
+      "title": "孤单又灿烂的神：鬼怪十周年特辑",
+      "originalTitle": "",
+      "type": "tv",
+      "genres": [
+        "真人秀"
+      ],
+      "year": 2026,
+      "region": "韩国",
+      "regionGroup": "日韩",
+      "language": "",
+      "rating": 9,
+      "ratingCount": 7446,
+      "directors": [
+        "李应福"
+      ],
+      "casts": [
+        "孔刘",
+        "金高银"
+      ],
+      "duration": "",
+      "episodes": "",
+      "status": "",
+      "poster": "assets/posters/38397649.jpg",
+      "summary": "为纪念开播十周年，剧中主演睽违多年再度聚首，展开特別旅行，重访经典场景、回顾难忘台词，并分享拍摄幕后故事，带领观众再次感受《鬼怪》孤单又灿烂的魅力。",
       "highlights": "",
       "audience": "",
       "tag": "🏆 神作",
@@ -2024,7 +2061,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 8.9,
-      "ratingCount": 1937253,
+      "ratingCount": 1937308,
       "directors": [
         "彼得·法雷里"
       ],
@@ -2062,7 +2099,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 8.9,
-      "ratingCount": 53029,
+      "ratingCount": 54384,
       "directors": [
         "马克·梅罗德"
       ],
@@ -2100,8 +2137,8 @@
       "region": "韩国",
       "regionGroup": "日韩",
       "language": "",
-      "rating": 8.9,
-      "ratingCount": 27774,
+      "rating": 8.8,
+      "ratingCount": 29093,
       "directors": [
         "安泰镇"
       ],
@@ -2140,7 +2177,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 8.8,
-      "ratingCount": 38147,
+      "ratingCount": 38232,
       "directors": [
         "张永新"
       ],
@@ -2180,7 +2217,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 8.6,
-      "ratingCount": 626788,
+      "ratingCount": 627311,
       "directors": [
         "克里斯托弗·诺兰"
       ],
@@ -2219,7 +2256,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 8.6,
-      "ratingCount": 34739,
+      "ratingCount": 34808,
       "directors": [
         "金国威"
       ],
@@ -2260,7 +2297,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 8.5,
-      "ratingCount": 27682,
+      "ratingCount": 27736,
       "directors": [
         "克里斯托弗·J·伯恩",
         "甘加·蒙泰罗"
@@ -2299,7 +2336,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 8.4,
-      "ratingCount": 91890,
+      "ratingCount": 92637,
       "directors": [
         "弗雷德·卡瓦耶"
       ],
@@ -2340,7 +2377,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 8.4,
-      "ratingCount": 50716,
+      "ratingCount": 51222,
       "directors": [
         "奥里奥尔·保罗"
       ],
@@ -2377,7 +2414,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 8.4,
-      "ratingCount": 5405,
+      "ratingCount": 5441,
       "directors": [
         "尤瓦尔·亚伯拉罕",
         "拉谢尔·瑟尔"
@@ -2415,7 +2452,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 8.4,
-      "ratingCount": 8491,
+      "ratingCount": 8521,
       "directors": [
         "阿尔·坎贝尔"
       ],
@@ -2454,7 +2491,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 8.3,
-      "ratingCount": 15024,
+      "ratingCount": 15113,
       "directors": [
         "贝丝·德阿拉霍"
       ],
@@ -2479,46 +2516,6 @@
       "platforms": []
     },
     {
-      "id": "db36899714",
-      "doubanId": "36899714",
-      "title": "罗摩衍那：传奇崛起",
-      "originalTitle": "",
-      "type": "movie",
-      "genres": [
-        "剧情",
-        "动作",
-        "奇幻",
-        "冒险"
-      ],
-      "year": 2026,
-      "region": "印度",
-      "regionGroup": "其他",
-      "language": "",
-      "rating": 8.3,
-      "ratingCount": 7718,
-      "directors": [
-        "涅提·蒂瓦里"
-      ],
-      "casts": [
-        "兰比尔·卡普尔",
-        "亚什"
-      ],
-      "duration": "",
-      "episodes": "",
-      "status": "",
-      "poster": "assets/posters/36899714.jpg",
-      "summary": "",
-      "highlights": "",
-      "audience": "",
-      "tag": "",
-      "listTag": "classic",
-      "curatorNote": "",
-      "series": "",
-      "wantCount": 0,
-      "oneLine": "",
-      "platforms": []
-    },
-    {
       "id": "db37806882",
       "doubanId": "37806882",
       "title": "我的有罪之人",
@@ -2534,7 +2531,7 @@
       "regionGroup": "日韩",
       "language": "",
       "rating": 8.3,
-      "ratingCount": 100173,
+      "ratingCount": 100356,
       "directors": [
         "朴丹熙"
       ],
@@ -2572,7 +2569,7 @@
       "regionGroup": "日韩",
       "language": "",
       "rating": 8.3,
-      "ratingCount": 11761,
+      "ratingCount": 11800,
       "directors": [
         "金子文纪",
         "坂上卓哉"
@@ -2597,6 +2594,46 @@
       "platforms": []
     },
     {
+      "id": "db36899714",
+      "doubanId": "36899714",
+      "title": "罗摩衍那：传奇崛起",
+      "originalTitle": "",
+      "type": "movie",
+      "genres": [
+        "剧情",
+        "动作",
+        "奇幻",
+        "冒险"
+      ],
+      "year": 2026,
+      "region": "印度",
+      "regionGroup": "其他",
+      "language": "",
+      "rating": 8.2,
+      "ratingCount": 7811,
+      "directors": [
+        "涅提·蒂瓦里"
+      ],
+      "casts": [
+        "兰比尔·卡普尔",
+        "亚什"
+      ],
+      "duration": "",
+      "episodes": "",
+      "status": "",
+      "poster": "assets/posters/36899714.jpg",
+      "summary": "",
+      "highlights": "",
+      "audience": "",
+      "tag": "",
+      "listTag": "classic",
+      "curatorNote": "",
+      "series": "",
+      "wantCount": 0,
+      "oneLine": "",
+      "platforms": []
+    },
+    {
       "id": "db35575567",
       "doubanId": "35575567",
       "title": "沙丘2",
@@ -2613,7 +2650,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 8.1,
-      "ratingCount": 576345,
+      "ratingCount": 576478,
       "directors": [
         "丹尼斯·维伦纽瓦"
       ],
@@ -2651,7 +2688,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 8.1,
-      "ratingCount": 343468,
+      "ratingCount": 343629,
       "directors": [
         "张晓波"
       ],
@@ -2688,7 +2725,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 8.1,
-      "ratingCount": 100881,
+      "ratingCount": 101154,
       "directors": [
         "赵文海"
       ],
@@ -2727,7 +2764,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 8,
-      "ratingCount": 5448,
+      "ratingCount": 5450,
       "directors": [
         "金成峰"
       ],
@@ -2766,7 +2803,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 8,
-      "ratingCount": 32877,
+      "ratingCount": 33047,
       "directors": [
         "克里斯蒂安·蒙吉"
       ],
@@ -2805,7 +2842,7 @@
       "regionGroup": "日韩",
       "language": "",
       "rating": 8,
-      "ratingCount": 15656,
+      "ratingCount": 15705,
       "directors": [
         "刘仁植"
       ],
@@ -2844,7 +2881,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 8,
-      "ratingCount": 8356,
+      "ratingCount": 8373,
       "directors": [
         "保罗·卡梅隆"
       ],
@@ -2881,7 +2918,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 8,
-      "ratingCount": 34906,
+      "ratingCount": 35111,
       "directors": [
         "王海龙"
       ],
@@ -2921,7 +2958,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 7.9,
-      "ratingCount": 12002,
+      "ratingCount": 12391,
       "directors": [
         "大卫·芬奇"
       ],
@@ -2959,7 +2996,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 7.9,
-      "ratingCount": 131864,
+      "ratingCount": 131978,
       "directors": [
         "猫的树"
       ],
@@ -2997,7 +3034,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 7.9,
-      "ratingCount": 66301,
+      "ratingCount": 66411,
       "directors": [
         "姚婷婷"
       ],
@@ -3034,7 +3071,7 @@
       "regionGroup": "日韩",
       "language": "",
       "rating": 7.9,
-      "ratingCount": 29863,
+      "ratingCount": 29910,
       "directors": [
         "李正林"
       ],
@@ -3072,7 +3109,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 7.8,
-      "ratingCount": 81930,
+      "ratingCount": 82001,
       "directors": [
         "于淼"
       ],
@@ -3110,7 +3147,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 7.8,
-      "ratingCount": 18558,
+      "ratingCount": 18581,
       "directors": [
         "迈克·弗拉纳根",
         "阿克塞尔·卡罗琳"
@@ -3151,7 +3188,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 7.7,
-      "ratingCount": 9297,
+      "ratingCount": 9385,
       "directors": [
         "安东·鲍德里"
       ],
@@ -3191,7 +3228,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 7.7,
-      "ratingCount": 478557,
+      "ratingCount": 478816,
       "directors": [
         "德斯汀·丹尼尔·克雷顿"
       ],
@@ -3232,7 +3269,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 7.6,
-      "ratingCount": 553220,
+      "ratingCount": 553244,
       "directors": [
         "凯瑟琳·哈德威克"
       ],
@@ -3273,7 +3310,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 7.5,
-      "ratingCount": 135018,
+      "ratingCount": 135446,
       "directors": [
         "詹姆斯·瓦特金斯"
       ],
@@ -3312,7 +3349,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 7.5,
-      "ratingCount": 18584,
+      "ratingCount": 18636,
       "directors": [
         "奎恩·谢法德"
       ],
@@ -3350,7 +3387,7 @@
       "regionGroup": "日韩",
       "language": "",
       "rating": 7.5,
-      "ratingCount": 9332,
+      "ratingCount": 9335,
       "directors": [
         "安畔锡"
       ],
@@ -3389,7 +3426,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 7.4,
-      "ratingCount": 14068,
+      "ratingCount": 14137,
       "directors": [
         "埃莉诺·威尔逊"
       ],
@@ -3428,7 +3465,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 7.4,
-      "ratingCount": 114794,
+      "ratingCount": 114819,
       "directors": [
         "杨阳"
       ],
@@ -3465,7 +3502,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 7.4,
-      "ratingCount": 16706,
+      "ratingCount": 16712,
       "directors": [
         "王海龙"
       ],
@@ -3504,7 +3541,7 @@
       "regionGroup": "日韩",
       "language": "",
       "rating": 7.4,
-      "ratingCount": 9153,
+      "ratingCount": 9178,
       "directors": [
         "汤川敦之"
       ],
@@ -3543,7 +3580,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 7.3,
-      "ratingCount": 283328,
+      "ratingCount": 283587,
       "directors": [
         "扎克·克雷格"
       ],
@@ -3582,7 +3619,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 7.3,
-      "ratingCount": 63809,
+      "ratingCount": 63831,
       "directors": [
         "杨磊"
       ],
@@ -3619,7 +3656,7 @@
       "regionGroup": "欧美",
       "language": "",
       "rating": 7.3,
-      "ratingCount": 5591,
+      "ratingCount": 5593,
       "directors": [
         "罗根·乔治",
         "瑟琳·赫德"
@@ -3657,7 +3694,7 @@
       "regionGroup": "华语",
       "language": "",
       "rating": 7.3,
-      "ratingCount": 18479,
+      "ratingCount": 18491,
       "directors": [
         "贾思皓"
       ],
